@@ -1,0 +1,27 @@
+/* =============================================
+   Layout general
+   ============================================= */
+#app {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1rem 0;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* =============================================
+   Filtros - iconos de ojo (visible/oculto)
+   ============================================= */
+.filter-completed .icon-visible {
+  display: inline;
+}
+.filter-completed .icon-hidden {
+  display: none;
+}
+.filter-completed input:checked ~ label .icon-visible {
+  display: none;
+}
+.filter-completed input:checked ~ label .icon-hidden {
+  display: inline;
+}
